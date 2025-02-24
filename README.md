@@ -10,31 +10,6 @@ DevOps Engineer with hands-on experience in cloud deployment, CI/CD pipelines, a
 - **Databases:** MySQL, MongoDB
 - **Operating Systems:** Linux (Shell Scripting)
 
-## 🚀 Current Project: Laptop Research & Analysis Platform
-
-A comprehensive platform to crawl, analyze, and recommend laptops based on user preferences.
-
-### Project Components:
-
-1. **Laptop Dashboard (🚧 In Progress)**
-   - Frontend web application for visualizing laptop data
-   - Built with React and Node.js
-   - Interactive interface for comparing specifications
-
-2. **Laptop Analyzer (✅ Complete)**
-   - Data cleaning and preprocessing engine
-   - Standardizes and validates crawled data
-   - Prepares clean dataset for dashboard
-
-3. **Laptop Crawler (✅ Complete)**
-   - Web scraping tool built with Python
-   - Extracts specifications from online retailers
-
-4. **Laptop Recommender (🚧 In Development)**
-   - AI-powered recommendation system
-   - Suggests laptops based on user requirements
-
-
 
 ## 🏗️ Previous Projects
 - **DevOps Tools Installation Suite:** A comprehensive collection of installation scripts for common DevOps tools on Ubuntu/Debian systems.
