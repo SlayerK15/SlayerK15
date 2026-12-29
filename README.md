@@ -1,36 +1,40 @@
-# Hi there! 👋 I'm Kanav Gathe
+# Hi, I'm Kanav Gathe 👋
 
-DevOps Engineer with hands-on experience in cloud deployment, CI/CD pipelines, and infrastructure management. Passionate about building scalable solutions and automating infrastructure.
+**MBA (Analytics) @ IIM Kashipur '28 · Aspiring Product Manager · CS engineer who builds**
 
-## 🔧 Technologies & Tools
+I build products, not just features. My timetable-sync app **LiveTimetable** onboarded 25 students at IIM Kashipur — 11 stayed. That gap taught me more about retention, onboarding, and asking for the smallest useful thing than any course, and it's why I want to work in product.
 
-- **Languages:** Python, Java, C++
-- **Cloud & DevOps:** AWS (EC2, ECS Fargate), GCP, Terraform, GitHub Actions, Jenkins
-- **Web Technologies:** HTML, CSS, JavaScript, React, Node.js, Express.js
-- **Databases:** MySQL, MongoDB
-- **Operating Systems:** Linux (Shell Scripting)
+## 🚀 Featured: LiveTimetable (CalendarApp)
 
+Reads IIM Kashipur's central timetable and creates/updates/removes Google Calendar events automatically when the schedule changes — across MBA A–D and MBA Analytics E–F, with guards so a bad timetable read never deletes a student's events.
 
-## 🏗️ Previous Projects
-- **DevOps Tools Installation Suite:** A comprehensive collection of installation scripts for common DevOps tools on Ubuntu/Debian systems.
-- **Simple Task Manager:** A minimalist Task Manager application built with Flask and MongoDB, containerized using Docker.
-- **Quotes App:** Custom API-based application deployed on AWS EC2
-- **Online Compiler:** Built using ECS Fargate and optimized with Fargate Spot
+- **Stack:** Next.js · FastAPI · PostgreSQL · Render
+- **Traction:** 25 students onboarded personally · 11 retained
+- **Lesson:** retention, not sign-ups, is the metric that matters
+- **Live:** [calendarapp-2r1h.onrender.com](https://calendarapp-2r1h.onrender.com) · **Code:** [SlayerK15/CalendarApp](https://github.com/SlayerK15/CalendarApp)
 
+## 💼 Experience
+
+- **Freelance Web Developer, Horizon Films** (May–Jun 2026) — client website end to end, requirements to deployment
+- **DevOps Intern, PearlThoughts** (Sep–Oct 2024) — AWS, Terraform, CI/CD with GitHub Actions; Medusa backend on ECS Fargate Spot
+
+## 🧭 What I bring to product
+
+Technical depth most PM candidates don't have — I can read the architecture, question the estimate, and still argue from the user's side of the table. Currently exploring product analytics, SQL, experimentation, and how AI changes product decisions.
+
+**Product:** Product Management · Product Analytics · User Research · A/B Testing · Roadmapping · Data Analysis
+**Data:** SQL · Python · PostgreSQL
+**Engineering:** AWS · Docker · Terraform · CI/CD · Linux · Shell Scripting · Next.js · FastAPI
 
 ## 🎓 Education
 
-- **B.E. in Computer Science** - Prof. Ram Meghe Institute of Technology & Research (CGPA: 8.63)
+- **IIM Kashipur** — MBA (Analytics), 2026–28
+- **Prof. Ram Meghe Institute of Technology** — BE, Computer Science, 8.63 CGPA
 
-## 📫 Connect with Me
+## 📫 Connect
 
-- Email: gathekanav@gmail.com
-- LinkedIn: [Kanav Gathe](https://linkedin.com/in/gathekanav/)
-- GitHub: [Profile](https://github.com/SlayerK15)
-- HashNode: [Blog](https://hashnode.com/@KanavGathe)
+- **LinkedIn:** [linkedin.com/in/gathekanav](https://www.linkedin.com/in/gathekanav)
+- **Email:** gathekanav@gmail.com
+- **Portfolio:** [github.com/SlayerK15/Portfolio](https://github.com/SlayerK15/Portfolio)
 
-## 🌱 Recent Certifications
-
-- Docker Training (KodeKloud)
-- Git and GitHub (IBM)
-- Cloud Computing (IBM)
+> Open to **Product Management internships — summer 2027 (~2 months)**.
